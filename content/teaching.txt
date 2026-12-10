@@ -1,0 +1,13 @@
+# Add one course per line, newest first.
+# Format: category | period | title | optional detail
+
+Official university courses | 2026–27 | Computer Science, Industrial Engineering
+Official university courses | 2026–27 | Introduction to Programming, Computer Science
+Official university courses | 2025–26 | Programming, Computer Science
+Official university courses | 2025–26 | Computer Science, Energy Engineering
+Official university courses | 2024–25 | Evaluation, Deployment and Monitoring of Models, Data Science
+
+
+Other courses | 2026 | Python programming | Samsung Innovation Campus IoT Diploma
+Other courses | 2024-2026 | Introduction to Data Analysis using AI Tools | Staff Training and Development Unit at UPV
+

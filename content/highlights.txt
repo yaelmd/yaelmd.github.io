@@ -1,0 +1,7 @@
+# Add one highlight per line, newest first.
+# Format: date | highlight
+
+April–June 2027 | I’ll be visiting the University of Cambridge.
+September 2026 | Presented two papers at ECML Workshops (September 2026 | Presented two papers at ECML Workshops: [SoGood 2026](https://sites.google.com/view/sogood-2026/program_1?authuser=0) and [QCDS 2026](https://qcds-2026.github.io/proceedings/10Moros-Daval.pdf))
+April 2026 | General scales unlock AI evaluation with explanatory and predictive power got published at [Nature](https://www.nature.com/articles/s41586-026-10303-2)!
+

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Selected publications by Yael Moros-Daval." />
+    <meta name="theme-color" content="#f3efe7" />
+    <title>Publications — Yael Moros-Daval</title>
+    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="main.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <a class="site-name" href="index.html">Yael Moros-Daval</a>
+      </div>
+      <nav class="tabs" aria-label="Main pages">
+        <a href="index.html">Home</a>
+        <a class="active" href="publications.html" aria-current="page">Publications</a>
+        <a href="teaching.html">Teaching</a>
+      </nav>
+    </header>
+
+    <main id="main" class="inside-page">
+      <header class="page-title">
+        <h1>Publications</h1>
+        <p>
+          Complete publication list ·
+          <a href="https://scholar.google.com/citations?user=HoYOts4AAAAJ&amp;hl=en">Google Scholar</a>
+        </p>
+      </header>
+
+      <div class="publication-tools">
+        <label for="publication-search">Filter publications</label>
+        <input
+          id="publication-search"
+          type="search"
+          placeholder="Search by title, author, venue, or year"
+          autocomplete="off"
+          data-publication-search
+        />
+        <p class="publication-count" data-publication-count aria-live="polite"></p>
+      </div>
+
+      <div class="publication-list" data-publications>
+        <article class="publication-item">
+          <p class="publication-year">2024</p>
+          <div>
+            <h2>Larger and more instructable language models become less reliable</h2>
+            <p class="authors">
+              Lexin Zhou, Wout Schellaert, Fernando Martínez-Plumed,
+              <strong>Yael Moros-Daval</strong>, César Ferri, and José Hernández-Orallo
+            </p>
+            <p class="venue"><cite>Nature</cite>, 634(8032), 61–68</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" data-no-publications hidden>No publications match that search.</p>
+    </main>
+  </body>
+</html>
